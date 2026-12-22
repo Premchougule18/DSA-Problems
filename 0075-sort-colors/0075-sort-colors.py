@@ -16,5 +16,6 @@ class Solution(object):
                 mid+=1
             else:
                 nums[mid],nums[high]=nums[high],nums[mid]
-                high-=1 
+                high-=1
+        return nums
         
